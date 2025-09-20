@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "ywdckxGZTVInsInEIFaom",
+      "username": "a.nnn.kk",
+      "createdAt": "2025-09-20T10:35:35.948Z",
+      "streak": 1,
+      "lastCompletionDate": "2025-09-20T10:35:57.442Z",
+      "badges": []
+    },
+    {
+      "id": "B8SQBmWdA3r9pzDDDDVNV",
+      "username": "DIVYA",
+      "createdAt": "2025-09-20T10:37:03.552Z",
+      "streak": 0,
+      "lastCompletionDate": null,
+      "badges": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "21sO5euegTQNUu1kYmn22",
+      "userId": "ywdckxGZTVInsInEIFaom",
+      "title": "PYTHON DONE",
+      "notes": "WOW",
+      "completedAt": "2025-09-20T10:35:57.442Z"
+    }
+  ],
+  "badges": []
+}
